@@ -10,7 +10,7 @@ Placeholder video here:
 
 
 
-[![IMAGE ALT TEXT HERE](http://www.uttersense.net/github_images/teleprompter.png)](http://www.youtube.com/watch?v=tLauf08Syb4)
+[![IMAGE ALT TEXT HERE](http://www.uttersense.net/github_images/mcp3008.png)](http://www.youtube.com/watch?v=k_bvzkWF0oI)
 
 **Video 1: Overview of hardware setup**
 
