@@ -19,7 +19,7 @@ Placeholder video here:
 
 
 
-### **2.1 Comparison with other configurations**
+### **2.1 Comparison with alternative realisations**
 
 
 
