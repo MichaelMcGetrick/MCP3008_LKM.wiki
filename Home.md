@@ -1,3 +1,4 @@
+##DATA SAMPLING USING THE MCP3008 ADC - ASSESSING THE EFFICIENCY OF A CUSTOM LINUX KERNEL MODULE ON RASPBERRY PI
 
 ## **1. Introduction**
 The object of this project is to assess the efficiency of a custom written Linux Kernel Module (device driver) running on a Raspberry Pi Linux system, and compare its data sampling capability with that of a common Microcontroller unit (MCU) - the Atmega328p - found on the Arduino Uno platform. The performance of the device driver is also compared with the use of the Broadcom library module BCM2835 for accessing the Raspberry Pi SPI controller from Linux user-space.
