@@ -28,6 +28,15 @@ Placeholder video here:
 ### **2.1 Comparison with alternative realisations**
 
 
+TBD
+
+
+
+![Sampling Image](http://www.uttersense.net/github_images/sampling_clk_0_68.png)
+
+
+![Sampling Image](http://www.uttersense.net/github_images/sampling_clk_1_37.png)
+
 
 
 ## **3. Conclusions**
