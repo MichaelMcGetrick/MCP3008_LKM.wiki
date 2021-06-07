@@ -32,11 +32,12 @@ TBD
 
 
 
-![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_0_68.png)
+![Sampling Image](http://www.uttersense.net/github_images/timer_integrity.png)
 
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_1_37.png)
 
+![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_fastloop.png)
 
 
 ## **3. Conclusions**
