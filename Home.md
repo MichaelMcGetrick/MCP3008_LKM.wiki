@@ -21,11 +21,10 @@ Figure 2.1 provides a schematic of the hardware layout. Video 2.1 provides a vis
 Figure 2.1 [TBD]
 
 
-![Sampling Image](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
+
+![Frequency Response](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
+
 **Figure 2.2: Frequency Response of high-pass filter sub circuit**
-
-
-
 
 
 
