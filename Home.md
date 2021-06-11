@@ -45,8 +45,8 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 
 Three realisations for sampling interval are considered:
 * Sampling by use of timers on the Atmega328p.
-Sampling by use of the delay functions of the Broadcom BCM2835 software library running on the RPI. The BCM2835 is a library that is accessed from user space in order to interface with external peripherals.
-Sampling by use of the nanosleep function in a software realisation that includes a custom device driver (LKM) running on the RPI.  
+* Sampling by use of the delay functions of the Broadcom BCM2835 software library running on the RPI. The BCM2835 is a library that is accessed from user space in order to interface with external peripherals.
+* Sampling by use of the nanosleep function in a software realisation that includes a custom device driver (LKM) running on the RPI.  
 
 Figure 2.2.1 illustrates the comparision between these realisations. As expected, the Atmega328p does well all the way up to around a sampling rate of 20kHz. The BCM2385 software does equally well. However,  
 
