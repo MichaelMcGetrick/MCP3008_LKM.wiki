@@ -22,6 +22,8 @@ Figure 2.1 [TBD]
 
 
 ![Sampling Image](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
+Figure 2.2: Frequency Response of high-pass filter sub circuit
+
 
 
 
