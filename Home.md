@@ -15,7 +15,7 @@ The signal is processed through a high pass filter and dc offset configuration b
 
 ### **2.1 Overview of hardware setup**
 
-Figure 2.1.1 provides a schematic of the hardware layout. Video 2.1 provides a visual depiction of the circuit with a graphical display of the signal provided by the display unit attached to the RPI. Figure 2.1.2 shows the Frequency Response of the high-pass filter sub-circuit as measured by the Arduino. 
+Figure 2.1.1 provides a schematic of the hardware layout. Video 2.1 provides a visual depiction of the circuit with a graphical display of the signal provided by the display unit attached to the RPI. Figure 2.1.2 shows the Frequency Response of the high-pass filter sub-circuit as measured by the Arduino. It shows that frequencies of 1Hz or more are effectively passed - needed for biological signals such as EEG where frequencies on the range 1-100Hz are of interest.
 
 
 Figure 2.1.1 [TBD]
