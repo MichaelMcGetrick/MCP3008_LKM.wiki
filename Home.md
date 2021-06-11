@@ -41,7 +41,7 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 <br>
 <br>
 
-### **2.1 Comparison with alternative realisations**
+### **2.2 Comparison with alternative realisations**
 
 
 TBD
