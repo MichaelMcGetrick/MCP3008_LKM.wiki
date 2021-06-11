@@ -15,16 +15,16 @@ The signal is processed through a high pass filter and dc offset configuration b
 
 ### **2.1 Overview of hardware setup**
 
-Figure 2.1 provides a schematic of the hardware layout. Video 2.1 provides a visual depiction of the circuit with a graphical display of the signal provided by the display unit attached to the RPI. Figure 2.2 shows the Frequency Response of the high-pass filter sub-circuit as measured by the Arduino. 
+Figure 2.1.1 provides a schematic of the hardware layout. Video 2.1 provides a visual depiction of the circuit with a graphical display of the signal provided by the display unit attached to the RPI. Figure 2.1.2 shows the Frequency Response of the high-pass filter sub-circuit as measured by the Arduino. 
 
 
-Figure 2.1 [TBD]
+Figure 2.1.1 [TBD]
 
 
 
 ![Frequency Response](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
 
-**Figure 2.2: Frequency Response of high-pass filter sub circuit**
+**Figure 2.1.2: Frequency Response of high-pass filter sub circuit**
 
 <br>
 <br>
@@ -32,7 +32,7 @@ Figure 2.1 [TBD]
 
 [![IMAGE ALT TEXT HERE](http://www.uttersense.net/github_images/mcp3008.png)](http://www.youtube.com/watch?v=k_bvzkWF0oI)
 
-**Video 2.1: Overview of hardware setup**
+**Video 2.1.1: Overview of hardware setup**
 
 
 The sampled signal is graphically displayed by running the [Simple-Graphics](https://github.com/MichaelMcGetrick/Simple-Graphics) software on the Raspberry Pi.
@@ -49,12 +49,14 @@ TBD
 
 
 ![Sampling Image](http://www.uttersense.net/github_images/timer_integrity.png)
+**Figure 2.2.1: Timer Integrity**
 
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_1_37.png)
+**Figure 2.2.2: Sampling Efficiencies Comprarison**
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_fastloop.png)
-
+**Figure 2.2.3: Fastloop Sampling Comparision**
 
 ## **3. Conclusions**
 TBD
