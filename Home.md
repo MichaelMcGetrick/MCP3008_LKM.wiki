@@ -21,7 +21,7 @@ Figure 2.1 provides a schematic of the hardware layout. Video 2.1 provides a vis
 Figure 2.1 [TBD]
 
 
-![Sampling Image](http://www.uttersense.net/github_images/timer_integrity.png)
+![Sampling Image](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
 
 
 
