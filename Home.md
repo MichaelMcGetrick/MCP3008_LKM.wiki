@@ -60,7 +60,9 @@ Figure 2.2.2 shows the relative sampling efficiencies when the software reads sa
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_1_37.png)
 
-**Figure 2.2.2: Sampling Efficiencies Comparison**
+**Figure 2.2.2: Sampling Efficiency Comparison**
+
+Figure 2.2.3 shows the mximum sampling rates achieved with each realisation when a formal delay is taken out of the sample read loop - referred to in this discussion as fast-looping. It is clear that the maximum frequencies obtained are dependent on SPI clock frequency. For the RPI realisations, maximum rates approximately double as the clck frequency is doubled. However, in the case of the RPI realisations, the LKM software does significantly better than the BCM2835 library software. In the case of SPI CLK for 1.37MHz, the LKM software realisation compares very favourably with the Atmega328p performance.  
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_fastloop.png)
 
