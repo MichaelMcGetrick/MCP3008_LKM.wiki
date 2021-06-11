@@ -56,7 +56,7 @@ Figure 2.2.1 illustrates the comparision between these realisations. As expected
 **Figure 2.2.1: Timer Integrity**
 
 
-Figure 2.2.2 shows the relative sampling efficiencies when the software reads samples from the MCP3008 module. The results for software RPI-LKM have been corrected for the delay errors, and the behaviour is identical to both the BCM2385 library and the Atmega328p realisations. For all realisations, it can be seen that the measured sampling rates are beginning to lag behind requested sampling rates as we go beyond    
+Figure 2.2.2 shows the relative sampling efficiencies when the software reads samples from the MCP3008 module. The results for software RPI-LKM have been corrected for the delay errors, and the behaviour is identical to both the BCM2385 library and the Atmega328p realisations. For all realisations, it can be seen that measured sampling rates for requested sampling rates in excess of 5000Hz are beginning to lag behind as the transfer time for MCP3008 data starts to become an appreciable fraction of the requested sampling interval.       
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_1_37.png)
 
