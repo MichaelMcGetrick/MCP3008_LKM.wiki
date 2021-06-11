@@ -26,10 +26,9 @@ Figure 2.1 [TBD]
 
 **Figure 2.2: Frequency Response of high-pass filter sub circuit**
 
-
-
-
-
+<br>
+<br>
+<br>
 
 [![IMAGE ALT TEXT HERE](http://www.uttersense.net/github_images/mcp3008.png)](http://www.youtube.com/watch?v=k_bvzkWF0oI)
 
