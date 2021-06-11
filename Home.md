@@ -55,7 +55,7 @@ TBD
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_1_37.png)
 
-**Figure 2.2.2: Sampling Efficiencies Comprarison**
+**Figure 2.2.2: Sampling Efficiencies Comparison**
 
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_fastloop.png)
 
