@@ -56,6 +56,8 @@ Figure 2.2.1 illustrates the comparision between these realisations. As expected
 **Figure 2.2.1: Timer Integrity**
 
 
+Figure 2.2.2 shows the relative sampling efficiencies when the software reads samples from the MCP3008 module. The results for software RPI-LKM have been corrected for the delay errors, and the behaviour is identical to using the BCM2385 library. 
+
 ![Sampling Image](http://www.uttersense.net/github_images/sampling_spi_clk_1_37.png)
 
 **Figure 2.2.2: Sampling Efficiencies Comparison**
