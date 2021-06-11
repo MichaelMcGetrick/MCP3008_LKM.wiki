@@ -43,8 +43,8 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 
 ### **2.2 Comparison with alternative realisations**
 
-Three realisations for sampling interval are considered:
-* Sampling by use of timers on the Atmega328p.
+Three realisations for sampling are considered. In all cases, the use of a Real Time Clock (DS3231 module) was used to independently time sampling intervals over many iterations. The results were then relayed to the Atmega328p or RPI using the I2C communication protocol.    
+* Sampling by use of timers on the Atmega328p. This was performed by the software developed in the [EEG-Simulator](https://github.com/MichaelMcGetrick/EEG-Simulator) repository. 
 * Sampling by use of the delay functions of the Broadcom BCM2835 software library running on the RPI. The BCM2835 is a library that is accessed from user space in order to interface with external peripherals.
 * Sampling by use of the nanosleep function in a software realisation that includes a custom device driver (LKM) running on the RPI.  
 
