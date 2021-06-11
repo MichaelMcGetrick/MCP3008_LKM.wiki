@@ -27,7 +27,7 @@ Figure 2.1 [TBD]
 **Video 2.1: Overview of hardware setup**
 
 
-The sampled signal is graphically displayed by running the [Simple-Graphics](https://github.com/MichaelMcGetrick/Simple-Graphics)Simple-Graphics software on the Raspberry Pi.
+The sampled signal is graphically displayed by running the [Simple-Graphics](https://github.com/MichaelMcGetrick/Simple-Graphics) software on the Raspberry Pi.
 
 
 
