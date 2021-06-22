@@ -30,7 +30,7 @@ Figure 2.1.1 [TBD]
 <br>
 <br>
 
-[![IMAGE ALT TEXT HERE](http://www.uttersense.net/github_images/mcp3008.png)](http://www.youtube.com/watch?v=k_bvzkWF0oI)
+[![IMAGE ALT TEXT HERE](http://www.uttersense.net/github_images/mcp3008.png)](http://www.youtube.com/watch?v=r4aGHhyfmYY)
 
 **Video 2.1.1: Overview of hardware setup**
 
