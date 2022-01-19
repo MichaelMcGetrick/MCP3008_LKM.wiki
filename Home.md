@@ -46,7 +46,7 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 TBD
 
 ![SPI Image](http://www.uttersense.net/github_images/spi_miso_red2.png)
-<br>
+
 
 ![SPI Image](http://www.uttersense.net/github_images/spi_mos1_red2.png)
 
