@@ -45,6 +45,9 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 ### **2.1.1 SPI Communications Analysis**
 TBD
 
+![SPI Image](http://www.uttersense.net/github_images/spi_miso_red2.png)
+
+
 <br>
 <br>
 <br>
