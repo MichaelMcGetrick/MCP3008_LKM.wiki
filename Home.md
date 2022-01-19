@@ -41,6 +41,16 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 <br>
 <br>
 
+
+### **2.1.1 SPI Communications Analysis**
+TBD
+
+<br>
+<br>
+<br>
+
+
+
 ### **2.2 Comparison with alternative realisations**
 
 Three realisations for sampling are considered. In all cases, the use of a Real Time Clock (DS3231 module) was used for independent time sampling measurements over many iterations. The results were then relayed to the Atmega328p or RPI using the I2C communication protocol.    
