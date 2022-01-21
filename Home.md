@@ -47,7 +47,7 @@ TBD
 ![SPI Image](http://www.uttersense.net/github_images/spi_clock&mosi_red2.png)
 ![SPI Image](http://www.uttersense.net/github_images/spi_miso_red2.png)
 ![SPI Image](http://www.uttersense.net/github_images/spi_mosi_red3.jpg)
-<img src="http://www.uttersense.net/github_images/spi_mosi_red2.png" width="100" height="100"/>
+<img src="http://www.uttersense.net/github_images/spi_mosi_red2.png" width="1000" height="467"/>
 
 
 <br>
