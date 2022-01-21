@@ -49,13 +49,13 @@ TBD
 <br>
 **Figure 2.1.1.1 SPI CLock**
 <br>
-img src="http://www.uttersense.net/github_images/spi_mosi_red3.png" width="730" height="340"/>
+<img src="http://www.uttersense.net/github_images/spi_mosi_red3.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.2 SPI MOSI**
 <br>
 <img src="http://www.uttersense.net/github_images/spi_miso_red3.png" width="730" height="340"/>
 <br>
-**Figure 2.1.1.2 SPI MISO**
+**Figure 2.1.1.3 SPI MISO**
 
 
 <br>
