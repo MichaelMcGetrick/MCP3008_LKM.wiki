@@ -48,14 +48,15 @@ TBD
 <img src="http://www.uttersense.net/github_images/spi_clock&mosi_red3.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.1 SPI CLock**
-<br>
+<br> <br>
 <img src="http://www.uttersense.net/github_images/spi_mosi_red3.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.2 SPI MOSI**
-<br>
+<br> <br>
 <img src="http://www.uttersense.net/github_images/spi_miso_red3.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.3 SPI MISO**
+<br><br>
 
 
 <br>
