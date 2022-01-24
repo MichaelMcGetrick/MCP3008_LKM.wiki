@@ -43,7 +43,9 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 
 
 #### **2.1.1 SPI Communications Analysis**
-Figures 2.11.1, 2.1.1.2 and 2.1.1.3 show SPI protocol bus traces for SPI CLK, MOSI and MISO frespectively. The traces were obtained by using the oscilloscope tool of the Digilent Analog Desicovery 2.
+Figures 2.11.1, 2.1.1.2 and 2.1.1.3 show SPI protocol bus traces for SPI CLK, MOSI and MISO frespectively. The traces were obtained by using the oscilloscope tool of the Digilent Analog Discovery](https://digilent.com/reference/test-and-measurement/analog-discovery-2/start).
+<br>
+<br>
 <br>
 <img src="http://www.uttersense.net/github_images/spi_clock&mosi_red3.png" width="730" height="340"/>
 <br>
