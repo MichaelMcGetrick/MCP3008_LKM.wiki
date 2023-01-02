@@ -48,7 +48,7 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 
 ![Signal Trace1](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/Rigol_complex_10Hz.png)
 
-**Figure 2.1.4: A Sampled signal - Rigol DS1202Z-E Oscilloscope** 
+**Figure 2.1.4: Analog signal capturedby Rigol DS1202Z-E Oscilloscope** 
 
 
 <br>
