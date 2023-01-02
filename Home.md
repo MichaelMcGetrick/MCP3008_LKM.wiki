@@ -38,7 +38,8 @@ Figure 2.1.1 [TBD]
 The sampled signal is graphically displayed by running the [Simple-Graphics](https://github.com/MichaelMcGetrick/Simple-Graphics) software on the Raspberry Pi.
 
 ![Frequency Response](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/complex_10Hz_1.png)
-**Figure 2.1.3: Sampled signal from the MCP3008 ADC**
+
+**Figure 2.1.3: A Sampled signal from the MCP3008 ADC**
 
 
 <br>
