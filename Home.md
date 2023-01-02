@@ -38,13 +38,11 @@ Figure 2.1.1 [TBD]
 The sampled signal is graphically displayed by running the [Simple-Graphics](https://github.com/MichaelMcGetrick/Simple-Graphics) software on the Raspberry Pi. Figure 2.1.3 shows a typical sampled signal from the MCP3008 ADC. Figure 2.1.4 shows the analog signal as captured by a Rigol oscilloscope before it is processed by the MCP3008.
 
 ![Signal Trace](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/complex_10Hz_1.png)
-
 **Figure 2.1.3: A Sampled signal - Linux Graphics Software**
 
 <br>
 
 ![Signal Trace1](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/Rigol_complex_10Hz.png)
-
 **Figure 2.1.4: A Sampled signal - Rigol DS1202Z-E Oscilloscope **
 
 
