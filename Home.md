@@ -39,7 +39,7 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 
 ![Signal Trace](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/complex_10Hz_1.png)
 
-**Figure 2.1.3: A Sampled signal - Linux Graphics Software**
+Figure 2.1.3: A Sampled signal - Linux Graphics Software
 
 <br>
 <br>
