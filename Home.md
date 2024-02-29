@@ -29,7 +29,7 @@ Figure 2.1.1 [TBD]
 
 <br>
 <!--- [![Overview](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)](http://www.youtube.com/watch?v=r4aGHhyfmYY) --->
-
+![Frequency Response](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)
 
 **Video 2.1.1: Overview of hardware setup**
 
