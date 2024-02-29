@@ -63,7 +63,7 @@ The output of the MCP3008 can be seen on the MISO trace. For a 10-bit ADC, the d
 <br>
 <br>
 <br>
-<img src="https://github.com/wiki_images/rigol_spi_clk_0.68mHz.png" width="730" height="340"/>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/rigol_spi_clk_0.68mHz.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.1 SPI CLock**
 <br> <br>
