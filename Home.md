@@ -29,7 +29,7 @@ Figure 2.1.1 [TBD]
 
 <br>
 
-[![Overview](https://github.com/MichaelMcGetrick/wiki-images/blob/master/mcp3008.png)](http://www.youtube.com/watch?v=r4aGHhyfmYY)
+[![Overview](https://github.com/MichaelMcGetrick/wiki_images/blob/master/mcp3008.png)](http://www.youtube.com/watch?v=r4aGHhyfmYY)
 
 
 **Video 2.1.1: Overview of hardware setup**
