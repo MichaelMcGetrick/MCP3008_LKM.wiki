@@ -67,11 +67,11 @@ The output of the MCP3008 can be seen on the MISO trace. For a 10-bit ADC, the d
 <br>
 **Figure 2.1.1.1 SPI CLock**
 <br> <br>
-<img src="http://www.uttersense.net/github_images/rigol_spi_mosi.png" width="730" height="340"/>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_spi_mosi.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.2 SPI MOSI**
 <br> <br>
-<img src="https://www.uttersense.net/github_images/rigol_spi_miso.png" width="730" height="340"/>
+<img src="https://github.com/MichaelMcGetrick/wiki_images/blob/master/rigol_spi_miso.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.3 SPI MISO**
 <br><br>
