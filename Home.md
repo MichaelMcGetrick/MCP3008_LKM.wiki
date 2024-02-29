@@ -49,7 +49,7 @@ The sampled signal is graphically displayed by running the [Simple-Graphics](htt
 
 ![Signal Trace1](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/Rigol_complex_10Hz.png)
 
-**Figure 2.1.4: Analog signal capturedby Rigol DS1202Z-E Oscilloscope** 
+**Figure 2.1.4: Analog signal captured by Rigol DS1202Z-E Oscilloscope** 
 
 
 <br>
@@ -63,7 +63,7 @@ The output of the MCP3008 can be seen on the MISO trace. For a 10-bit ADC, the d
 <br>
 <br>
 <br>
-<img src="https://github.com/MichaelMcGetrick/wiki_images/rigol_spi_clk_0.68mHz.png" width="730" height="340"/>
+<img src="https://github.com/MichaelMcGetrick/blob/master/wiki_images/rigol_spi_clk_0.68mHz.png" width="730" height="340"/>
 <br>
 **Figure 2.1.1.1 SPI CLock**
 <br> <br>
