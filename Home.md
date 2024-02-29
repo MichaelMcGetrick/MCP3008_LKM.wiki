@@ -28,11 +28,7 @@ Figure 2.1.1 [TBD]
 **Figure 2.1.2: Frequency Response of high-pass filter sub circuit**
 
 <br>
-<br>
-<br>
-
-
-[![Overview of Hardware Setup](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)](http://www.youtube.com/watch?v=r4aGHhyfmYY)
+<!--- [![Overview](https://github.com/MichaelMcGetrick/Simple-Graphics/blob/master/images/freq_response_white.png)](http://www.youtube.com/watch?v=r4aGHhyfmYY) --->
 
 
 **Video 2.1.1: Overview of hardware setup**
